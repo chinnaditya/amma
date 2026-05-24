@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Data Cleaning & Visualization</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f7fb;
+      color:#333;
+      line-height:1.6;
+    }
+
+    /* HEADER */
+
+    header{
+      background:linear-gradient(to right,#0f172a,#2563eb);
+      color:white;
+      padding:20px 60px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    header h1{
+      font-size:32px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      font-weight:bold;
+    }
+
+    nav a:hover{
+      color:#facc15;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:80px 60px;
+      background:white;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      width:50%;
+    }
+
+    .hero-text h2{
+      font-size:48px;
+      color:#1e3a8a;
+      margin-bottom:20px;
+    }
+
+    .hero-text p{
+      font-size:18px;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      background:#2563eb;
+      color:white;
+      padding:14px 28px;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#1d4ed8;
+    }
+
+    .hero img{
+      width:420px;
+      border-radius:15px;
+    }
+
+    /* FEATURES */
+
+    .features{
+      padding:70px 60px;
+      text-align:center;
+    }
+
+    .features h2{
+      font-size:38px;
+      margin-bottom:40px;
+      color:#1e293b;
+    }
+
+    .feature-boxes{
+      display:flex;
+      justify-content:center;
+      gap:30px;
+      flex-wrap:wrap;
+    }
+
+    .box{
+      background:white;
+      width:300px;
+      padding:30px;
+      border-radius:15px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .box:hover{
+      transform:translateY(-8px);
+    }
+
+    .box h3{
+      color:#2563eb;
+      margin-bottom:15px;
+    }
+
+    /* VISUALIZATION SECTION */
+
+    .visualization{
+      background:#e0e7ff;
+      padding:70px 60px;
+      text-align:center;
+    }
+
+    .visualization h2{
+      font-size:38px;
+      margin-bottom:20px;
+      color:#1e3a8a;
+    }
+
+    .chart{
+      display:flex;
+      justify-content:center;
+      align-items:flex-end;
+      gap:25px;
+      margin-top:50px;
+      height:300px;
+    }
+
+    .bar{
+      width:70px;
+      background:#2563eb;
+      border-radius:8px 8px 0 0;
+      position:relative;
+      transition:0.3s;
+    }
+
+    .bar:hover{
+      background:#1d4ed8;
+    }
+
+    .bar span{
+      position:absolute;
+      bottom:-35px;
+      left:50%;
+      transform:translateX(-50%);
+      font-weight:bold;
+    }
+
+    /* FOOTER */
+
+    footer{
+      background:#0f172a;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:900px){
+
+      .hero{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .hero-text{
+        width:100%;
+        margin-bottom:40px;
+      }
+
+      .hero img{
+        width:100%;
+        max-width:400px;
+      }
+
+      header{
+        flex-direction:column;
+      }
+
+      nav{
+        margin-top:15px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header>
+    <h1>DataViz Project</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Charts</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero">
+
+    <div class="hero-text">
+      <h2>Data Cleaning & Visualization</h2>
+
+      <p>
+        Transform raw data into meaningful insights using
+        data cleaning, analysis, and visualization techniques.
+      </p>
+
+      <button class="btn">Get Started</button>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900"
+         alt="Data Visualization">
+  </section>
+
+  <!-- FEATURES -->
+
+  <section class="features">
+
+    <h2>Project Features</h2>
+
+    <div class="feature-boxes">
+
+      <div class="box">
+        <h3>Data Cleaning</h3>
+        <p>
+          Remove duplicate values, handle missing data,
+          and organize datasets efficiently.
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Data Analysis</h3>
+        <p>
+          Analyze datasets using charts, graphs,
+          and statistical methods.
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Visualization</h3>
+        <p>
+          Create attractive visual reports to present
+          insights clearly and effectively.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VISUALIZATION -->
+
+  <section class="visualization">
+
+    <h2>Sample Data Visualization</h2>
+
+    <p>Monthly Data Processing Report</p>
+
+    <div class="chart">
+
+      <div class="bar" style="height:220px;">
+        <span>Jan</span>
+      </div>
+
+      <div class="bar" style="height:160px;">
+        <span>Feb</span>
+      </div>
+
+      <div class="bar" style="height:260px;">
+        <span>Mar</span>
+      </div>
+
+      <div class="bar" style="height:190px;">
+        <span>Apr</span>
+      </div>
+
+      <div class="bar" style="height:280px;">
+        <span>May</span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+    <p>© 2026 Data Cleaning & Visualization Project | Designed with HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
